@@ -1,4 +1,4 @@
-The source code use the manim community edition.
+The source code use the manim community edition with the default or the Cairo renderer.
 
 
 
